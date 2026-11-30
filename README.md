@@ -4,10 +4,10 @@ I build AI infrastructure, and lately, ways to check what AI systems actually di
 
 #### Building now
 
-**CapSeal: receipts for AI** · [committed-streams](https://github.com/rochmanofenna/committed-streams)
+**Birdwatch** · [birdwatchai.vercel.app](https://birdwatchai.vercel.app) · [code](https://github.com/rochmanofenna/committed-streams)
 
 When you pay for an AI model through a provider, you can't check what you got: which model answered, whether it was
-cut down to save money, or whether the bill was right. committed-streams gives every LLM response a signed,
+cut down to save money, or whether the bill was right. Birdwatch gives every LLM response a signed,
 tamper-evident receipt that can be opened one piece at a time, and runs audits whose questions are locked before the
 run and whose answers are sealed before grading.
 
