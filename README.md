@@ -1,5 +1,8 @@
 ### Ryan Rochmanofenna
 
+[![Website: rochmanofenna.xyz](https://img.shields.io/badge/Website-rochmanofenna.xyz-f2b37c?style=for-the-badge&labelColor=1c1f25)](https://rochmanofenna.xyz)
+[![Resume](https://img.shields.io/badge/Resume-PDF-eceef2?style=for-the-badge&labelColor=1c1f25)](resume/RyanRochmanofennaResume.pdf)
+
 I build AI infrastructure, and lately, ways to check what AI systems actually did.
 
 #### Building now
